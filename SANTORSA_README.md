@@ -33,3 +33,9 @@ To run, simply run python src/optimization_analysis.py in the console. Evidence 
 # Week 7
 ## Deliverable 1
 To run the full metric audit and export all standalone source CSVs, run python src/analysis/full_audit.py in the console. To regenerate all 16 heatmaps, distributions, and optimization figures strictly from the exported source CSV files and record the figure-source links, run python src/analysis/regenerate_figures.py in the console. The Audited Master Table, VC/VA Table, and Figure-Source Links Table are saved to the results folder and documented in docs/week_7_deliverables.pdf
+# Week 8
+## All deliverables
+To verify all 12 quantitative and scope manuscript claims against the locked Week 7 datasets and export the claim-evidence mapping table, run python src/analysis/claim_evidence_audit.py in the console. The audited claim-evidence map is saved to results/claim_evidence_map.csv, the complete first IEEE-style manuscript draft is saved under docs/ieee_manuscript_draft.pdf, and the 10-slide merged presentation deck is saved under docs/merged_slides_week8.pptx (with a PDF copy at docs/merged_slides_week8.pdf).
+# Week 9
+## All deliverables
+To run the end-to-end clean-room reproducibility verification and export the revision audit log across all weeks, run python src/analysis/verify_reproducibility.py in the console. The revision log is saved to results/revision_audit_log.csv and docs/week_9_revision_log.pdf, the camera-ready IEEE manuscript is saved under docs/ieee_manuscript_final.pdf, and the finalized presentation deck is saved under docs/merged_slides_week8.pptx
