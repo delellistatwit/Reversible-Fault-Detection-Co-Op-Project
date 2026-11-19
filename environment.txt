@@ -3,7 +3,6 @@
 #
 # Tested:
 #   Python 3.14.7 on Windows 11
-#   Python 3.13.16 on Linux
 #
 # Required:
 #   Python 3.13 or newer

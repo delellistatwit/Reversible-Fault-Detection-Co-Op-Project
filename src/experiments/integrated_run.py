@@ -1,7 +1,7 @@
 """First integrated run: simulator -> fault generator -> detection matrix -> greedy selection.
 
 Run from the repository root:
-    python -m src.experiments.experiments.integrated_run
+    python -m src.experiments.integrated_run
 
 Writes results/integrated_run_<circuit>.json and prints a summary.
 """
@@ -121,6 +121,6 @@ def run(circuit_id):
 
 if __name__ == "__main__":
     # Run every circuit, or only the ones named on the command line:
-    #   python -m src.experiments.experiments.integrated_run FREDKIN7 HAM7
+    #   python -m src.experiments.integrated_run FREDKIN7 HAM7
     for cid in sys.argv[1:] or CIRCUITS:
         run(cid)
