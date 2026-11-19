@@ -1,0 +1,9 @@
+rev_id,section,issue_addressed,artifact_updated,status
+REV-1,Abstract & Sec. IV-B,Lock exact HAM7 OTS=5 and GAP=0 proof status across all tables.,results/audited_master_table.csv & Table I,VERIFIED
+REV-2,Sec. III-B & Table II,Verify all 80 VC/VA mathematical identities across 10 circuits.,results/vc_va_table.csv & Table II,VERIFIED
+REV-3,Sec. IV-A & IV-B,Decouple all 16 figures from memory via 32 standalone source CSVs.,results/figure_source_links.csv & results/figures/*.png,VERIFIED
+REV-4,Sec. IV & V,Enforce strict separation of Measured Facts (Sec. IV) from Explanations (Sec. V).,docs/ieee_manuscript_final.pdf,VERIFIED
+REV-5,Sec. IV-B & Hardware,Verify VHDL std_logic_vector bit ordering (wire 0 leftmost) for ModelSim.,results/vhdl_test_vectors.txt,VERIFIED
+REV-6,Sec. VI-A & VI-B,"Explicitly state NP-hard set cover (GAP=0), single-fault, and 2^n limits.",docs/ieee_manuscript_final.pdf (Claims C11-C12),VERIFIED
+REV-7,Appendix Table V,"Map all 12 manuscript claims to locked Run IDs, CSVs, and Figure IDs.",results/claim_evidence_map.csv,VERIFIED
+REV-8,Merged Slide Deck,Align 10-slide presentation deck numbers and embedded 300-DPI charts with Table I.,docs/merged_slides_week8.pptx,VERIFIED
