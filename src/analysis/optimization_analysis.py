@@ -295,9 +295,24 @@ def generate_figures(summary_rows: list, traces_by_circuit: dict, results_dir: P
     plt.close(fig)
 
 
+def resolve_results_dir() -> Path:
+    """Resolves the repository-root results/ directory regardless of script depth."""
+    analysis_dir = Path(__file__).resolve().parent
+    src_dir = analysis_dir.parent
+    repo_root = src_dir.parent
+
+    for candidate in (repo_root / "results", src_dir / "results", analysis_dir / "results"):
+        if candidate.exists() and any(candidate.glob("integrated_run_*.json")):
+            return candidate
+
+    out_dir = repo_root / "results"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    return out_dir
+
+
 def main():
-    repo_root = Path(__file__).resolve().parent.parent
-    results_dir = repo_root / "results"
+    results_dir = resolve_results_dir()
+    results_dir.mkdir(parents=True, exist_ok=True)
 
     summary_rows = []
     traces_by_circuit = {}
@@ -391,6 +406,9 @@ def main():
             f"Red: {reduction_pct:>6.2f}% | Ret: {retention_pct:>6.2f}% | "
             f"Greedy: {greedy_runtime_ms:>8.4f} ms"
         )
+
+    if not summary_rows:
+        print(f"WARNING: No integrated_run_*.json files found in {results_dir}")
 
     # Save Optimization Summary Table CSV
     csv_path = results_dir / "optimization_summary_table.csv"
